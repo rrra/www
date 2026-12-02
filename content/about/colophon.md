@@ -1,8 +1,8 @@
 +++
 title = "Colophon"
 +++
-This website serves both both our club members and prospective hams
-by providing easy access to current club information and other
+This website serves our current and prospective club members (and
+hams) by providing easy access to current club information and other
 hobby-related content in a device independent and highly performant
 manner, and by demonstrating that our club is an active organization.
 
@@ -27,9 +27,6 @@ site are &copy;2012--{{< year >}} {{< mailto K0STK >}} and are based on
 * CC BY-SA 4.0 - [Creative Commons](https://licensebuttons.net/l/by-sa/4.0/)
 
 This website features a [Blank Page] to commemorate the [TPILB-Project].
-
-This website does ***not*** use cookies.
-
 
 {{< license >}}
 
