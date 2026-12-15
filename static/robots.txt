@@ -2,7 +2,7 @@
 Sitemap: http://rrra.org/sitemap.xml
 
 User-agent: *
-Disallow: /xyzzy
+Disallow: /plugh
 
 User-agent: *
 Disallow: /s/
