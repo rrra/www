@@ -3,8 +3,9 @@ created = "2026-11-18T13:50:04-06:00"
 date = "2027-06-26T13:00:00-05:00"
 endTime = "2027-06-27T13:00:00-05:00"
 publishDate = "2026-11-18"
-title = "Field Day 2027 Fort Abercrombie"
+title = "Field Day 2027"
 linkTitle = "Field Day"
+slug = "field-day"
 location = "TBD"
 contact = "fieldday"
 #aprs = "FD-RRRA"
@@ -12,7 +13,7 @@ dates = [ "Outreach" ]
 aliases = [ "/cal/2027/field-day/" ]
 outputs = [ "HTML", "Calendar" ]
 upcoming = "force"
-update = 0
+update = 1
 #status = "canceled"	# Uncomment line to mark this event as canceled	
 +++
 >Field Day is ham radio's open house. Every June, more than 40,000 hams
